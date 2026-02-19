@@ -71,6 +71,7 @@ curl -X POST http://127.0.0.1:8000/generate \
 - Post LinkedIn prêt à publier : `docs/LINKEDIN_POST_FR.md`
 - Checklist assets portfolio : `docs/PORTFOLIO_ASSETS_CHECKLIST.md`
 
+
 ## Rust Physics Kernel (Genesis-RS)
 
 Un kernel Rust dédié est ajouté dans `genesis-rs/` pour une base industrielle haute performance (f64 strict, serde, WASM-ready):
