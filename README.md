@@ -70,7 +70,7 @@ curl -X POST http://127.0.0.1:8000/generate \
 
 - Post LinkedIn prêt à publier : `docs/LINKEDIN_POST_FR.md`
 - Checklist assets portfolio : `docs/PORTFOLIO_ASSETS_CHECKLIST.md`
-- Évaluation physique forward-flight : `docs/FORWARD_FLIGHT_PHYSICS_EVALUATION_FR.md`
+
 
 ## Rust Physics Kernel (Genesis-RS)
 
