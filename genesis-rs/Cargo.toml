@@ -1,0 +1,21 @@
+[package]
+name = "genesis-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Genesis-Core Rust physics kernel (hover momentum theory)"
+license = "MIT"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[features]
+default = []
+wasm = ["dep:wasm-bindgen"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+thiserror = "1"
+wasm-bindgen = { version = "0.2", optional = true }
+
+[dev-dependencies]
+approx = "0.5"
